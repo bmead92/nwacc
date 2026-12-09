@@ -1,10 +1,8 @@
 import "./AboutUs.scss";
 import Strings from "../../../data/strings/Strings";
-import PdfRenderer from "../../shared/pdf/PdfRenderer";
 
 const AboutUs = () => {
-  const doc = Strings.membership.documents[4];
-  return (
+  return(
     <>
       <div className="aboutUsContainer">
         <div className="peopleHeader">{Strings.people}</div>
@@ -47,11 +45,36 @@ const AboutUs = () => {
           </div>
         </div>
       </div>
-      <h2 className="importantLinksContainer">{doc.name}</h2>
-      <PdfRenderer url={doc.url} />
-      <a className="importantLinks" href={doc.url} key={doc.index} download>
-        {Strings.pdfDownload}
-      </a>
+      <h2 className="importantLinksContainer">Contact Us</h2>
+      <div className="contactUsCard">
+        <div className="contactGroup">
+          {Strings.officers.map((person) => (
+            <p key={person.index}>
+              <strong>{person.title}</strong> – {person.name}
+              {person.phone && (
+                <> – <a href={`tel:${person.phone.replace(/-/g, "")}`}>{person.phone}</a></>
+              )}
+              {person.email && (
+                <> – <a href={`mailto:${person.email}`}>{person.email}</a></>
+              )}
+            </p>
+          ))}
+        </div>
+        <div className="contactGroup">
+          {Strings.committees.map((person) => (
+            <p key={person.index}>
+              <strong>{person.title}</strong> – {person.name}
+              {person.phone && (
+                <> – <a href={`tel:${person.phone.replace(/-/g, "")}`}>{person.phone}</a></>
+              )}
+              {person.email && (
+                <> – <a href={`mailto:${person.email}`}>{person.email}</a></>
+              )}
+            </p>
+          ))}
+        </div>
+      </div>
+
     </>
   );
 };

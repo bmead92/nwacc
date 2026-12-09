@@ -184,3 +184,191 @@ p {
         font-size: small;
     }
 }
+.autocrossCard {
+  max-width: 850px;
+  margin: 1.5rem auto 2rem auto;
+  padding: 2rem 2.25rem;
+  background-color: rgba(248, 246, 246, 0.6);
+  backdrop-filter: blur(6px);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  color: #222;
+  text-align: center;
+  text-shadow: none;
+  letter-spacing: 0.02em;
+  line-height: 1.65;
+
+  .sectionTitle {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 1.75rem;
+    color: #111;
+    text-shadow: none;
+  }
+
+  .bodyCopy {
+    margin: 0 auto 1.25rem auto;
+    font-size: 1.25rem;
+    text-align: left;
+    color: rgba(21, 29, 25, 1.0);
+    text-shadow: none;
+    -webkit-text-stroke: 0;
+  }
+
+  .venueCallout {
+    background-color: rgba(0, 0, 0, 0.055);
+    border-left: 5px solid #c8102e;
+    padding: 0.9rem 1.25rem;
+    border-radius: 6px;
+    font-weight: 500;
+    text-align: left;
+  }
+
+  .weekendCallout {
+    background-color: rgba(46, 107, 78, 0.18);
+    border-left: 5px solid #2e6b4e;
+    color: #163627;
+    padding: 0.9rem 1.25rem;
+    margin: 0 auto 1.5rem auto;
+    border-radius: 6px;
+    font-weight: 500;
+  }
+
+  .scheduleGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .scheduleItem {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr 1.4fr;
+    align-items: center;
+    padding: 0.75rem 1.25rem;
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+    gap: 0.75rem;
+
+    .eventDate {
+      font-weight: 700;
+      color: #c8102e;
+      text-align: left;
+    }
+
+    .eventName {
+      font-weight: 600;
+      color: #222;
+      text-align: center;
+    }
+
+    .eventLocation {
+      color: #444;
+      font-size: 0.95rem;
+      text-align: right;
+    }
+  }
+
+  .feesGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .feeBox {
+    background-color: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+    padding: 1.25rem 1rem;
+
+    .feePrice {
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: #c8102e;
+      margin-bottom: 0.35rem;
+    }
+
+    .feeTier {
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 0.35rem;
+    }
+
+    .feeDetail {
+      font-size: 0.9rem;
+      color: #1d1c1c;
+    }
+  }
+
+  .feesNote {
+    margin: 0;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.92);
+    font-weight: 500;
+    color: #222;
+    text-shadow: none;
+    -webkit-text-stroke: 0;
+  }
+
+  .ctaButtonRow {
+    display: flex;
+    justify-content: center;
+
+    .ctaBtn {
+      padding: 0.8rem 1.6rem;
+      border-radius: 6px;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: 0.03em;
+      background-color: #c8102e;
+      color: #080808;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+
+      &:hover {
+        transform: translateY(-1px);
+        opacity: 0.92;
+      }
+    }
+  }
+
+  .docLinksRow {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+
+    .docTextLink {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #0044cc;
+      text-decoration: underline;
+      text-shadow: none;
+
+      &:hover {
+        color: #c8102e;
+      }
+    }
+  }
+}
+
+@media (max-width: 700px) {
+  .autocrossCard {
+    .scheduleItem,
+    .feesGrid {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+
+    .scheduleItem .eventDate,
+    .scheduleItem .eventName,
+    .scheduleItem .eventLocation {
+      text-align: center;
+    }
+  }
+}
+.autocrossCard,
+.autocrossCard * {
+  text-shadow: none !important;
+  -webkit-text-stroke: 0 !important;
+}

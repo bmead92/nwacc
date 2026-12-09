@@ -19,33 +19,51 @@ code {
 .backgroundImage {
   min-height: 100vh;
   width: 100vw;
-  background-position: center;
+  background-position: center 10%;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: calc(80%);
   opacity: 0.9;
 }
 
 .homepage {
-  background-image: url('../src/assets/images/homepage.png');
+  background-size: calc(100%);
+  background-position: 30%;
+  background-attachment: fixed;
+  background-image: url('../src/assets/images/threecars.jpg');
 }
 
 .autocross {
-  background-image: url('../src/assets/images/autocross.png');
+  background-size: calc(100%);
+  background-position: 20%;
+  background-attachment: fixed;
+  background-image: url('../src/assets/images/grid.jpg');
 }
 
 .membership {
+  background-size: calc(100%);
+  background-position: 20%;
+  background-attachment: fixed;
   background-image: url('../src/assets/images/membership.png');
 }
 
 .show-n-shine {
+  background-size: calc(100%);
+  background-position: 20%;
+  background-attachment: fixed;
   background-image: url('../src/assets/images/show-n-shine.png');
 }
 
 .externalLinks {
+  background-size: calc(100%);
+  background-position: 20%;
+  background-attachment: fixed;
   background-image: url('../src/assets/images/external.png');
 }
 
 .important {
+  background-size: calc(100%);
+  background-position: 20%;
+  background-attachment: fixed;
   background-image: url('../src/assets/images/important.png');
 }
 

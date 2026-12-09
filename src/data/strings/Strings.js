@@ -11,7 +11,13 @@ import byLaws from "../../assets/files/ByLaws.pdf";
 import constitution from "../../assets/files/Constitution.pdf";
 import contactUs from "../../assets/files/ContactUs.pdf";
 import expense from "../../assets/files/ExpenseReimbursementForm.pdf";
-import dave from "../../assets/images/DaveKaiser.jpg";
+import dave from "../../assets/images/DaveK.jpg";
+import rob from "../../assets/images/RobS.jpg";
+import don from "../../assets/images/DonG.jpg";
+import arthur from "../../assets/images/ArthurG.jpg";
+import ken from "../../assets/images/KenJ.jpg";
+import robs from "../../assets/images/RobTrophy.jpg"
+
 
 const Strings = {
   pdfDownload: "Download PDF",
@@ -24,32 +30,43 @@ const Strings = {
   },
   introduction: {
     label: `introduction`,
-    content: `The Northwest Association of Corvette Clubs was created in 1972 to organize Corvette Clubs in the Pacific Northwest.
-        Our goals are to increase participation, improve communication among member Corvette Clubs, further the development and quality of Corvettes, and improve services avaiable to Corvette owners.
+    content: `Founded in 1972 to unite Corvette clubs across the Pacific Northwest, 
+    the Northwest Association of Corvette Clubs (NWACC) is dedicated to bringing Corvette enthusiasts together
+    —whether through local clubs or as members at large.. 
+    Each season, NWACC hosts a minimum five of the most engaging and affordable autocross events in the region. 
+    Our mission is to grow the community, elevate the quality of Corvette events, and share our passion for the drive.
         `,
   },
   officers: [
     {
       title: "President",
       name: "Arthur Green",
-      picture: placeHolder,
+      phone: "253-846-6211",
+      email: "ajgreen40@comcast.net",
+      picture: arthur,
       index: 0,
     },
     {
       title: "Vice President",
       name: "Rob Spring",
-      picture: placeHolder,
+      phone: "360-771-9418",
+      email: "robmx29@gmail.com",
+      picture: rob,
       index: 1,
     },
     {
       title: "Secretary",
       name: "Ken Jones",
-      picture: placeHolder,
+      phone: "425-345-4374",
+      email: "vintageracer@att.net",
+      picture: ken,
       index: 2,
     },
     {
       title: "Treasurer",
       name: "Dave Kaiser",
+      phone: "503-784-3858",
+      email: "davekaiser56@gmail.com",
       picture: dave,
       index: 3,
     },
@@ -58,24 +75,32 @@ const Strings = {
     {
       title: "Member at Large Rep.",
       name: "Don Goff",
-      picture: placeHolder,
+      phone: "253-350-6616",
+      email: "dgoff15@gmail.com",
+      picture: don,
       index: 0,
     },
     {
       title: "Car Show Chair",
-      name: "Meagan Renick",
+      name: "Open",
+      phone: "",
+      email: "",
       picture: placeHolder,
       index: 1,
     },
     {
       title: "Autocross Chair",
       name: "Rob Spring",
-      picture: placeHolder,
+      phone: "360-771-9418",
+      email: "robmx29@gmail.com",
+      picture: robs,
       index: 2,
     },
     {
       title: "Insurance Chair",
       name: "Dave Kaiser",
+      phone: "503-784-3858",
+      email: "davekaiser56@gmail.com",
       picture: dave,
       index: 3,
     },
@@ -104,7 +129,75 @@ const Strings = {
       eventsHeader: "Autocross Events",
       eventsText: "Future events will be represented here.",
     },
+    pageStrings: {
+      header: "Autocross",
+      documentsHeader: "Rules & Reference Documents",
+      eventsHeader: "2027 Autocross Schedule",
+      eventsText: "Future events will be represented here.",
+      howItWorksHeader: "How Autocross Works & Our Venue",
+      howItWorksIntro:
+        "Autocross is a safe, low-pressure, timed precision driving competition where you navigate a technical course laid out with traffic cones—one car on course at a time against the clock. Whether you drive a daily-driver Corvette or a track-prepped build, you get maximum seat time, friendly coaching from experienced drivers, and zero wheel-to-wheel contact risk.",
+      venueHighlight:
+        "We run at the premier autocross facility in Washington and Oregon: the massive abandoned runway at Sanderson Airfield in Shelton, WA. Its wide-open asphalt expanse lets us design fun, flowing, safe courses with generous runoff.",
+      feesHeader: "2027 Entry Fees & Membership",
+      feesNote:
+        "Not part of a local NWACC club? Join as a Member-at-Large for $35/year and save $10 on every single event—paying for itself in just four events!",
+    },
+    entryFees: [
+      {
+        tier: "NWACC Club / Member-at-Large",
+        price: "$55",
+        detail: "Per event entry fee",
+        index: 0,
+      },
+      {
+        tier: "Non-Member Entry",
+        price: "$65",
+        detail: "Per event entry fee (open to all drivers)",
+        index: 1,
+      },
+      {
+        tier: "Member-at-Large Annual Dues",
+        price: "$35 / yr",
+        detail: "Includes $10 off every event entry fee",
+        index: 2,
+      },
+    ],
     eventsTable: {},
+     weekendNote:
+      "Make it a full motorsport weekend! Our friends at Viper Club NW host an autocross every Saturday right before our Sunday events—come out for a full weekend of driving and camaraderie.",
+    eventsList: [
+      {
+        date: "May 9, 2027 (Sun)",
+        name: "Event #1",
+        location: "Sanderson Field, Shelton, Wa.",
+        index: 0,
+      },
+      {
+        date: "June 6, 2027 (Sun)",
+        name: "Event #2",
+        location: "Sanderson Field, Shelton, Wa.",
+        index: 1,
+      },
+      {
+        date: "July 11, 2027 (Sun)",
+        name: "Event #3",
+        location: "Sanderson Field, Shelton, Wa.",
+        index: 2,
+      },
+      {
+        date: "August 15, 2027 (Sun)",
+        name: "Event #4",
+        location: "Sanderson Field, Shelton, Wa.",
+        index: 3,
+      },
+      {
+        date: "September 12, 2027 (Sun)",
+        name: "Event #5",
+        location: "Sanderson Field, Shelton, Wa.",
+        index: 4,
+      },
+    ],
     eventsScoringTables: {},
     historicalScoringTables: [],
     documents: [

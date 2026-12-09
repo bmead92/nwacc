@@ -110,6 +110,16 @@ const ExternalLinks = () => {
           );
         })}
       </div>
+      <div className="racing">
+        <h2 className="linksHeader">{Strings.externalLinks.racing.header}</h2>
+        {Strings.externalLinks.racing.links.map((club) => {
+          return (
+            <Link className="corvetteLinks" to={club.url} key={club.index}>
+              {club.name}
+            </Link>
+          );
+        })}
+      </div>
     </div>
   );
 };

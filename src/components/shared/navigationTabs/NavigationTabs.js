@@ -17,14 +17,24 @@ const NavigationTabs = () => {
           })}
 
           {/* Scorekeeper Registration Link */}
-          <Link className="navigationLink" to={Strings.scoreKeeper.url}>
+          <a
+            className="navigationLink"
+            href={Strings.scoreKeeper.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {Strings.scoreKeeper.label}
-          </Link>
+          </a>
 
           {/* Facebook Link */}
-          <Link className="navigationLink" to={Strings.facebook.url}>
+          <a
+            className="navigationLink"
+            href={Strings.facebook.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {Strings.facebook.label}
-          </Link>
+          </a>
         </div>
       </Collapsible>
 
@@ -39,14 +49,24 @@ const NavigationTabs = () => {
         })}
 
         {/* Scorekeeper Registration Link */}
-        <Link className="navigationLink" to={Strings.scoreKeeper.url}>
+        <a
+          className="navigationLink"
+          href={Strings.scoreKeeper.url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           {Strings.scoreKeeper.label}
-        </Link>
+        </a>
 
         {/* Facebook Link */}
-        <Link className="navigationLink" to={Strings.facebook.url}>
+        <a
+          className="navigationLink"
+          href={Strings.facebook.url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           {Strings.facebook.label}
-        </Link>
+        </a>
       </div>
     </>
   );

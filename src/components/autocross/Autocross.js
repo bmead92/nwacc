@@ -28,6 +28,7 @@ const Autocross = () => {
             </div>
           ))}
         </div>
+        <p className="registrationNotice">{pageStrings.registrationNote}</p>
 
         <div className="ctaButtonRow">
           <a

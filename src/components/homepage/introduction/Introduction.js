@@ -28,6 +28,9 @@ const Introduction = () => {
           <span>•</span>
           <span><strong>Maximum Seat Time:</strong> Fun, low-pressure competition</span>
         </div>
+        <p className="registrationNotice">
+          {Strings.autocross.pageStrings.registrationNote}
+        </p>
 
         <div className="ctaButtonRow">
           <a

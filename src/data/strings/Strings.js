@@ -125,15 +125,9 @@ const Strings = {
   autocross: {
     pageStrings: {
       header: "Autocross",
-      documentsHeader: "Documents",
-      eventsHeader: "Autocross Events",
-      eventsText: "Future events will be represented here.",
-    },
-    pageStrings: {
-      header: "Autocross",
       documentsHeader: "Rules & Reference Documents",
       eventsHeader: "2027 Autocross Schedule",
-      eventsText: "Future events will be represented here.",
+      registrationNote: "Registration opens February 10th, 2027 at 12:00 PM PST.",
       howItWorksHeader: "How Autocross Works & Our Venue",
       howItWorksIntro:
         "Autocross is a safe, low-pressure, timed precision driving competition where you navigate a technical course laid out with traffic cones—one car on course at a time against the clock. Whether you drive a daily-driver Corvette or a track-prepped build, you get maximum seat time, friendly coaching from experienced drivers, and zero wheel-to-wheel contact risk.",

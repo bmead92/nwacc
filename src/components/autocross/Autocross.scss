@@ -311,6 +311,14 @@ p {
     -webkit-text-stroke: 0;
   }
 
+  .registrationNotice {
+    margin: 0 auto 1rem auto;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #c8102e;
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+  }
   .ctaButtonRow {
     display: flex;
     justify-content: center;

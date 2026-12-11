@@ -1,12 +1,28 @@
+import { Link } from "react-router-dom";
 import "./Autocross.scss";
 import Strings from "../../data/strings/Strings";
-
+import resultsData from "../../data/strings/resultsData";
 const Autocross = () => {
   const { pageStrings, weekendNote, eventsList, entryFees, documents } =
     Strings.autocross;
 
   return (
     <div className="autocrossContainer">
+      {/* Top Strip: Past Results & Recaps Glass Tiles */}
+   <div className="autocrossCard resultsBarCard">
+     <div className="resultsBarLabel">Past Results &amp; Weekend Recaps:</div>
+     <div className="yearTilesRow">
+       {resultsData.years.map((yr) => (
+         <Link
+           key={yr}
+           to={`/autocross/results/${yr}`}
+           className="yearGlassTile"
+         >
+           {yr}
+         </Link>
+       ))}
+     </div>
+   </div>
       {/* Section 1: How Autocross Works & Sanderson Airfield Spotlight */}
       <div className="autocrossCard">
         <h2 className="sectionTitle">{pageStrings.howItWorksHeader}</h2>

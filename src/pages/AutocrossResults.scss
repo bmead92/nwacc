@@ -1,0 +1,252 @@
+.resultsPageContainer {
+  padding-bottom: 3.5rem;
+}
+
+.resultsCard {
+  max-width: 960px;
+  margin: 1.25rem auto 1.75rem auto;
+  padding: 1.75rem 2.25rem;
+  background-color: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(6px);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  color: #222;
+  text-shadow: none !important;
+  -webkit-text-stroke: 0 !important;
+  letter-spacing: 0.015em;
+  line-height: 1.6;
+
+  * {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+  }
+}
+
+.topControlBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 1.75rem;
+
+  .backBtn {
+    font-weight: 700;
+    color: #222;
+    text-decoration: none;
+    padding: 0.45rem 0.9rem;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.06);
+
+    &:hover {
+      background: #222;
+      color: #fff;
+    }
+  }
+
+  .yearSwitchRow {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+
+    .yearPill {
+      padding: 0.45rem 1.05rem;
+      border-radius: 6px;
+      font-weight: 700;
+      text-decoration: none;
+      color: #222;
+      background: rgba(0, 0, 0, 0.06);
+
+      &.activeYear,
+      &:hover {
+        background: #c8102e;
+        color: #fff;
+      }
+    }
+  }
+}
+
+.seasonHeading,
+.sectionHeading {
+  margin: 0 0 0.35rem 0;
+  text-align: center;
+  color: #111;
+}
+
+.seasonSubheading,
+.tableFootnote {
+  margin: 0 0 1.25rem 0;
+  text-align: center;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.modeTabsRow,
+.eventPillsRow {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.modeTab {
+  padding: 0.65rem 1.35rem;
+  border-radius: 6px;
+  border: 2px solid #c8102e;
+  background: transparent;
+  color: #c8102e;
+  font-weight: 700;
+  cursor: pointer;
+
+  &.activeMode,
+  &:hover {
+    background: #c8102e;
+    color: #fff;
+  }
+}
+
+.eventPill {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.8);
+  color: #222;
+  font-weight: 600;
+  cursor: pointer;
+
+  &.activeEvent,
+  &:hover {
+    background: #222;
+    color: #fff;
+  }
+}
+
+.recapCard {
+  text-align: left;
+
+  .eventMeta {
+    font-weight: 700;
+    color: #c8102e;
+    font-size: 0.95rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .recapTitle {
+    margin: 0 0 1.25rem 0;
+    color: #111;
+    font-size: 1.6rem;
+    border-bottom: 2px solid rgba(200, 16, 46, 0.25);
+    padding-bottom: 0.6rem;
+  }
+
+  .recapSection {
+    margin-bottom: 1.25rem;
+
+    h3 {
+      margin: 0 0 0.4rem 0;
+      color: #c8102e;
+      font-size: 1.15rem;
+    }
+
+    p {
+      margin: 0;
+      color: #222;
+    }
+
+    ul {
+      margin: 0.4rem 0 0 1.25rem;
+      padding: 0;
+
+      li {
+        margin-bottom: 0.5rem;
+        color: #222;
+      }
+    }
+  }
+}
+
+.classTableBlock {
+  margin-bottom: 2rem;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  .classHeader {
+    margin: 0 0 0.5rem 0;
+    padding: 0.55rem 0.9rem;
+    background: #222;
+    color: #fff;
+    border-radius: 6px 6px 0 0;
+    font-size: 1.05rem;
+  }
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.resultsTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.92);
+  font-size: 0.95rem;
+
+  th,
+  td {
+    padding: 0.6rem 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  }
+
+  th {
+    background: rgba(0, 0, 0, 0.06);
+    font-weight: 700;
+    color: #111;
+  }
+
+  .firstPlaceRow {
+    background-color: rgba(200, 16, 46, 0.07);
+  }
+
+  .posCell,
+  .driverCell {
+    font-weight: 700;
+  }
+
+  .timeCell {
+    font-weight: 700;
+    color: #111;
+  }
+
+  .pointsCell {
+    font-weight: 800;
+    color: #c8102e;
+  }
+}
+.championshipRuleNote {
+  max-width: 760px;
+  margin: 0.5rem auto 1.5rem auto;
+  padding: 0.75rem 1.25rem;
+  background-color: rgba(200, 16, 46, 0.1);
+  border-left: 4px solid #c8102e;
+  border-radius: 6px;
+  font-weight: 700;
+  color: #111;
+  text-align: center;
+}
+
+.nonQualifierRow {
+  opacity: 0.68;
+}
+.scorekeeperArchiveBox {
+  text-align: center;
+  padding: 0.25rem 0;
+
+  .scorekeeperArchiveText {
+    margin: 0 0 1rem 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #111 !important;
+  }}

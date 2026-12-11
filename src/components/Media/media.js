@@ -1,19 +1,37 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import "./media.scss";
 import Strings from "../../data/strings/Strings";
 
 const EventCarousel = ({ gallery }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
+  const [isVisible, setIsVisible] = useState(false);
+  const carouselRef = useRef(null);
   const total = gallery.photos.length;
 
   useEffect(() => {
-    if (total <= 1 || isPaused) return;
+    const node = carouselRef.current;
+    if (!node) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsVisible(entry.isIntersecting);
+      },
+      { threshold: 0.4 }
+    );
+
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (total <= 1 || isPaused || !isVisible) return;
     const timer = setInterval(() => {
       setCurrentIndex((prev) => (prev === total - 1 ? 0 : prev + 1));
     }, 5000);
     return () => clearInterval(timer);
-  }, [total, isPaused]);
+  }, [total, isPaused, isVisible]);
+
   const prevSlide = () => {
     setCurrentIndex((prev) => (prev === 0 ? total - 1 : prev - 1));
   };
@@ -25,8 +43,10 @@ const EventCarousel = ({ gallery }) => {
   const currentPhoto = gallery.photos[currentIndex];
 
   return (
-    <div className="carouselBlock"
-    onMouseEnter={() => setIsPaused(true)}
+    <div
+      ref={carouselRef}
+      className="carouselBlock"
+      onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
       <h3 className="galleryTitle">{gallery.title}</h3>

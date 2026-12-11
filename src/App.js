@@ -2,6 +2,7 @@ import "./App.scss";
 import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import Homepage from "./pages/Homepage";
 import Autocross from "./pages/Autocross";
+import AutocrossResultsPage from "./pages/AutocrossResultsPage";
 import Membership from "./pages/Membership";
 import ShowNShine from "./pages/ShowNShine";
 import ExternalLinks from "./pages/Links";
@@ -17,6 +18,7 @@ function App() {
         <Route exact path="/" element={<Homepage />}></Route>
         {/* Autocross*/}
         <Route exact path="/autocross" element={<Autocross />}></Route>
+        <Route path="/autocross/results/:year" element={<AutocrossResultsPage />}></Route>
         {/* Media */}
         <Route exact path="/media" element={<MediaPage />}></Route>
         {/* Membership */}

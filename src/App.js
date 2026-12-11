@@ -6,6 +6,7 @@ import Membership from "./pages/Membership";
 import ShowNShine from "./pages/ShowNShine";
 import ExternalLinks from "./pages/Links";
 import ImportantDocuments from "./pages/ImportantDocumentsPage";
+import MediaPage from "./pages/MediaPage";
 
 function App() {
   return (
@@ -16,6 +17,8 @@ function App() {
         <Route exact path="/" element={<Homepage />}></Route>
         {/* Autocross*/}
         <Route exact path="/autocross" element={<Autocross />}></Route>
+        {/* Media */}
+        <Route exact path="/media" element={<MediaPage />}></Route>
         {/* Membership */}
         <Route exact path="/membership" element={<Membership />}></Route>
         {/* Show-n-Shine */}

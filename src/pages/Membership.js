@@ -7,7 +7,7 @@ const MembershipPage = () => {
   return (
     <div className="backgroundImage membership">
       <NavigationTabs />
-      <Header title="Membership" />
+      <Header title="Club Membership" />
       <Membership />
     </div>
   );

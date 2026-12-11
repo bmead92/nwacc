@@ -16,7 +16,22 @@ import rob from "../../assets/images/RobS.jpg";
 import don from "../../assets/images/DonG.jpg";
 import arthur from "../../assets/images/ArthurG.jpg";
 import ken from "../../assets/images/KenJ.jpg";
-import robs from "../../assets/images/RobTrophy.jpg"
+import robs from "../../assets/images/RobTrophy.jpg";
+import group from "../../assets/images/group grid.jpg";
+import rsbv from "../../assets/images/RSBV.jpg";
+import greenvette from "../../assets/images/GreenVette.jpg";
+import miket from "../../assets/images/miket.jpg";
+import adamgrid from "../../assets/images/adamgrid.jpg";
+import bert from "../../assets/images/bert.jpg";
+import joez06 from "../../assets/images/joezo6.jpg";
+import timgrid from "../../assets/images/timgrid.jpg";
+import firsttime from "../../assets/images/firsttime.jpg";
+import lsfest from "../../assets/images/lsfest.jpg";
+import lsgrid from "../../assets/images/lsgrid.jpg";
+import kyle from "../../assets/images/kyle.jpg";
+import adamridge from "../../assets/images/adamridge.jpg";
+
+
 
 
 const Strings = {
@@ -129,8 +144,9 @@ const Strings = {
       eventsHeader: "2027 Autocross Schedule",
       registrationNote: "Registration opens February 10th, 2027 at 12:00 PM PST.",
       howItWorksHeader: "How Autocross Works & Our Venue",
+      videoUrl: "https://www.youtube.com/embed/I3188_JxtiM?autoplay=1&mute=1&controls=0&playsinline=1",
       howItWorksIntro:
-        "Autocross is a safe, low-pressure, timed precision driving competition where you navigate a technical course laid out with traffic cones—one car on course at a time against the clock. Whether you drive a daily-driver Corvette or a track-prepped build, you get maximum seat time, friendly coaching from experienced drivers, and zero wheel-to-wheel contact risk.",
+        "Autocross is a safe, low-pressure, timed precision driving competition where you navigate a technical course laid out with traffic cones—one car on course at a time against the clock. Whether you drive a daily-driver, Corvette, or a track-prepped build, you get maximum seat time, friendly coaching from experienced drivers, and zero wheel-to-wheel contact risk. Even if you don't drive a Corvette, you can still participate in our events and enjoy the camaraderie of the Corvette community, we welcome you to come join the fun.",
       venueHighlight:
         "We run at the premier autocross facility in Washington and Oregon: the massive abandoned runway at Sanderson Airfield in Shelton, WA. Its wide-open asphalt expanse lets us design fun, flowing, safe courses with generous runoff.",
       feesHeader: "2027 Entry Fees & Membership",
@@ -209,7 +225,7 @@ const Strings = {
   },
   membership: {
     pageStrings: {
-      header: "Membership",
+      header: "Clubs Membership",
     },
     documents: [
       {
@@ -223,7 +239,7 @@ const Strings = {
         index: 1,
       },
       {
-        name: "Membership Cost",
+        name: "Clubs Membership Cost",
         url: costToBelong,
         index: 2,
       },
@@ -269,14 +285,11 @@ const Strings = {
   pages: [
     { name: "Home", path: "/", index: 0 },
     { name: "Autocross", path: "/autocross", index: 1 },
-    { name: "Membership", path: "/membership", index: 2 },
+    { name: "Media", path: "/media", index: 2 },
     { name: "Show-n-Shine", path: "/shownshine", index: 3 },
-    { name: "Important Documents", path: "/importantdocuments", index: 4 },
-    {
-      name: "External Links",
-      path: "/externallinks",
-      index: 5,
-    },
+    { name: "Clubs Membership", path: "/membership", index: 4 },
+    { name: "Important Documents", path: "/importantdocuments", index: 5 },
+    { name: "External Links", path: "/externallinks", index: 6 },
     // TODO: Create page
     // {
     //   name: "In Memoriam",
@@ -284,6 +297,127 @@ const Strings = {
     //   index: 5,
     // },
   ],
+  media: {
+    header: "Event Media & Videos",
+    galleriesHeader: "Recent Event Photo Galleries",
+    galleries2Header: "Photos away from Autocross Events",
+    videosHeader: "In-Car & Roof-Cam Videos",
+    galleries: [
+      {
+        title: "Sanderson Airfield Autocross Highlights",
+        subtitle: "Action from the runway course in Shelton, WA",
+        photos: [
+          {
+            src: group,
+            caption: "Sanderson Airfield Autocross 2026.",
+            index: 0,
+          },
+          {
+            src: joez06,
+            caption: "Sanderson Airfield Autocross 2026.",
+            index: 1,
+          },
+          {
+            src: timgrid,
+            caption: "Sanderson Airfield Autocross 2026.",
+            index: 2,
+          },
+          {
+            src: firsttime,
+            caption: "First time driving autocross.",
+            index: 3,
+          },
+        ],
+        index: 0,
+      },
+      {
+        title: "NWACC Autocross Is open to all cars, not just Corvettes",
+        subtitle: "Open-class & guest cars joining us on the Sanderson Airfield runway",
+        photos: [
+          {
+            src: greenvette,
+            caption: "It's on the lift before it's on the track.",
+            index: 0,
+          },
+          {
+            src: adamgrid,
+            caption: "The Grid.",
+            index: 1,
+          },
+          {
+            src: bert,
+            caption: "Free Rides!",
+            index: 2,
+          },
+          {
+            src: kyle,
+            caption: "Kyle's smile says it all.",
+            index: 3,
+          }
+
+        ],
+        index: 1,
+      },
+    ],
+    videos: [
+      {
+        title: "Roof-Cam POV Run – Sanderson Field June 2026",
+        description: "Full lap view navigating the technical slaloms and sweepers.",
+        embedUrl: "https://www.youtube.com/embed/H2mnQekg2Nk",
+        index: 0,
+      },
+      {
+        title: "Roof-Cam 2 POV Run – Sanderson Field July 2026",
+        description: "Same Car Different Course - Full lap view.",
+        embedUrl: "https://www.youtube.com/embed/CbXswYLyy5Q",
+        index: 1,
+      },
+    ],
+    galleries2: [
+      {
+        title: "Away from the Autocross",
+        subtitle: "Corvettes in other action.",
+        photos: [
+          {
+            src: rsbv,
+            caption: "Showing off.",
+            index: 0,
+          },
+          {
+            src: robs,
+            caption: "The Rewards of a Great Run at Buttonwillow Raceway 2026.",
+            index: 1,
+          },
+          {
+            src: rob,
+            caption: "Ready for a great day on course, Buttonwillow Raceway 2026.",
+            index: 2,
+          },
+          {
+            src: miket,
+            caption: "Mike T. and his C6 Z06 at The Ridge Raceway 2026.",
+            index: 3,
+          },
+          {
+            src: adamridge,
+            caption: "Adam pushing his Miata at The Ridge Raceway 2026.",
+            index: 4,
+          },
+          {
+            src: lsfest,
+            caption: "LS Fest 2026.",
+            index: 5,
+          },
+          {
+            src: lsgrid,
+            caption: "The Grid at LS Fest 2026.",
+            index: 6,
+          },
+        ],
+        index: 0,
+      },
+    ],
+  },
   scoreKeeper: {
     label: "Scorekeeper Registration",
     url: "https://scorekeeper.wwscc.org/register/nwacc2020/events",
@@ -534,6 +668,6 @@ const Strings = {
       ],
     },
   },
-};
+}
 
 export default Strings;

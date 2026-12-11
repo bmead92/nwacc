@@ -11,7 +11,18 @@ const Autocross = () => {
       <div className="autocrossCard">
         <h2 className="sectionTitle">{pageStrings.howItWorksHeader}</h2>
         <p className="bodyCopy">{pageStrings.howItWorksIntro}</p>
-        <div className="venueCallout">{pageStrings.venueHighlight}</div>
+         <div className="venueCallout">{pageStrings.venueHighlight}</div>
+
+        {pageStrings.videoUrl && (
+          <div className="videoWrapper">
+            <iframe
+              src={pageStrings.videoUrl}
+              title="NWACC Autocross Video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        )}
       </div>
 
       {/* Section 2: 2027 Schedule + Viper Club NW Weekend Note */}

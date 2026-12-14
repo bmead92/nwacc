@@ -1,6 +1,6 @@
 import "./Header.scss";
 import React from "react";
-import logo from "../../../assets/images/nwacc_emblem.jpg";
+import logo from "../../../assets/images/home1.png";
 
 const Header = ({ title }) => {
   return (

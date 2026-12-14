@@ -54,7 +54,42 @@
         font-size: 1em;
     }
 }
+.corvetteMarquee {
+    width: 100vw;
+    height: 100px;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.6); // Matches your .Collapsible background
+    display: flex;
+    align-items: center;
+}
 
+.marqueeTrack {
+    display: flex;
+    width: max-content;
+    animation: scrollLeft 30s linear infinite;
+
+    &:hover {
+        animation-play-state: paused;
+    }
+
+    img {
+        height: 80px;
+        width: auto;
+        margin: 0 28px;
+        object-fit: contain;
+        flex-shrink: 0;
+        border-radius: 6px;
+    }
+}
+
+@keyframes scrollLeft {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
 // Media queries
 
 // 4k+

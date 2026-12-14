@@ -30,7 +30,7 @@ import lsfest from "../../assets/images/lsfest.jpg";
 import lsgrid from "../../assets/images/lsgrid.jpg";
 import kyle from "../../assets/images/kyle.jpg";
 import adamridge from "../../assets/images/adamridge.jpg";
-
+import sandersonax from "../../assets/images/Sanderson AX.jpg";
 
 
 
@@ -327,6 +327,9 @@ const Strings = {
             caption: "First time driving autocross.",
             index: 3,
           },
+          {src: sandersonax,
+           caption: "Autocross in Action at Sanderson Airfield.",
+          index: 4,}
         ],
         index: 0,
       },

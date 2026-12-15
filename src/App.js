@@ -23,8 +23,8 @@ function App() {
         <Route exact path="/media" element={<MediaPage />}></Route>
         {/* Membership */}
         <Route exact path="/membership" element={<Membership />}></Route>
-        {/* Show-n-Shine */}
-        <Route exact path="/shownshine" element={<ShowNShine />}></Route>
+        {/* Competition Code */}
+        <Route exact path="/competitioncode" element={<ShowNShine />}></Route>
         {/* External Links*/}
         <Route exact path="/externallinks" element={<ExternalLinks />}></Route>
         {/* External Links*/}

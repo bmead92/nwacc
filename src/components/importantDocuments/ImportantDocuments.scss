@@ -19,7 +19,14 @@
     text-shadow: $globalTextShadow;
     text-align: center;
 }
-
+.reimbursementLinkContainer {
+    margin-top: 24px;
+    margin-bottom: 32px;
+    padding-top: 16px;
+    padding-bottom: 28px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
 .importantLinks {
     @include globalLinks();
     display: flex;

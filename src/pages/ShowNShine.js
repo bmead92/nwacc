@@ -7,7 +7,7 @@ const ShowNShinePage = () => {
   return (
     <div className="backgroundImage show-n-shine">
       <NavigationTabs />
-      <Header title="Show-n-Shine" />
+      <Header title="Competition Code" />
       <ShowNShine />
     </div>
   );

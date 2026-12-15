@@ -88,37 +88,41 @@ const Strings = {
   ],
   committees: [
     {
-      title: "Member at Large Rep.",
-      name: "Don Goff",
-      phone: "253-350-6616",
-      email: "dgoff15@gmail.com",
-      picture: don,
-      index: 0,
-    },
-    {
-      title: "Car Show Chair",
-      name: "Open",
-      phone: "",
-      email: "",
-      picture: placeHolder,
-      index: 1,
-    },
-    {
       title: "Autocross Chair",
       name: "Rob Spring",
       phone: "360-771-9418",
       email: "robmx29@gmail.com",
       picture: robs,
-      index: 2,
+      index: 0,
+      
     },
+
     {
       title: "Insurance Chair",
       name: "Dave Kaiser",
       phone: "503-784-3858",
       email: "davekaiser56@gmail.com",
       picture: dave,
-      index: 3,
+      index: 1,
+      
     },
+    {
+      title: "Member at Large Rep.",
+      name: "Don Goff",
+      phone: "253-350-6616",
+      email: "dgoff15@gmail.com",
+      picture: don,
+      index: 2,
+      
+    },
+        //{
+      //title: "Car Show Chair",
+      //name: "Open",
+      //phone: "",
+      //email: "",
+      //picture: placeHolder,
+      //index: 3,
+    //},
   ],
   importantDocuments: [
     {
@@ -257,10 +261,10 @@ const Strings = {
   },
   showNShine: {
     pageStrings: {
-      header: "Show-n-Shine",
-      eventsHeader: "Shine-n-Shine Events",
-      participants: "Participants",
-      judges: "Judges",
+      header: "Competition Code",
+      eventsHeader: "Competition Code",
+      //participants: "Participants",
+      //judges: "Judges",
     },
     documents: [
       {
@@ -270,23 +274,23 @@ const Strings = {
       },
     ],
     adminDocuments: [
-      {
-        name: "NWACC Show-n-Shine Program and Policies",
-        url: showNShine,
-        index: 0,
-      },
-      {
-        name: "NWACC Shine-n-Show Judging Sheet",
-        url: judgesSheet,
-        index: 1,
-      },
+      //{
+        //name: "NWACC Show-n-Shine Program and Policies",
+       // url: showNShine,
+        //index: 0,
+      //},
+      //{
+       // name: "NWACC Shine-n-Show Judging Sheet",
+       // url: judgesSheet,
+       // index: 1,
+      //},
     ],
   },
   pages: [
     { name: "Home", path: "/", index: 0 },
     { name: "Autocross", path: "/autocross", index: 1 },
     { name: "Media", path: "/media", index: 2 },
-    { name: "Show-n-Shine", path: "/shownshine", index: 3 },
+    { name: "Competition Code", path: "/competitioncode", index: 3 },
     { name: "Clubs Membership", path: "/membership", index: 4 },
     { name: "Important Documents", path: "/importantdocuments", index: 5 },
     { name: "External Links", path: "/externallinks", index: 6 },

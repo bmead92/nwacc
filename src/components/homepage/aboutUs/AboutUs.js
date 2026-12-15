@@ -27,7 +27,7 @@ const AboutUs = () => {
           </div>
           <div className="committeesContainer">
             <div className="committeesHeader">{Strings.committeesString}</div>
-            <div className="commiteesInnerContainer">
+            <div className="committeesInnerContainer">
               {Strings.committees.map((committee) => {
                 return (
                   <h3 className="committee" key={committee.index}>

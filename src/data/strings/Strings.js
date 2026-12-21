@@ -31,7 +31,7 @@ import lsgrid from "../../assets/images/lsgrid.jpg";
 import kyle from "../../assets/images/kyle.jpg";
 import adamridge from "../../assets/images/adamridge.jpg";
 import sandersonax from "../../assets/images/Sanderson AX.jpg";
-
+import JonN from "../../assets/images/JonN.jpg";
 
 
 const Strings = {
@@ -379,6 +379,12 @@ const Strings = {
         embedUrl: "https://www.youtube.com/embed/CbXswYLyy5Q",
         index: 1,
       },
+      {
+        title: "Jon Nidermayer – Sanderson Field 2026",
+        description: "Camaro - Full lap view.",
+        embedUrl: "https://www.youtube.com/embed/rlJ2tnYxXD4",
+        index: 2,
+      },
     ],
     galleries2: [
       {
@@ -396,29 +402,34 @@ const Strings = {
             index: 1,
           },
           {
+            src: JonN,
+            caption: "Member At Large - Jon, at Optima 2026 Spring Mountain Raceway.",
+            index: 2,
+          },
+          {
             src: rob,
             caption: "Ready for a great day on course, Buttonwillow Raceway 2026.",
-            index: 2,
+            index: 3,
           },
           {
             src: miket,
             caption: "Mike T. and his C6 Z06 at The Ridge Raceway 2026.",
-            index: 3,
+            index: 4,
           },
           {
             src: adamridge,
             caption: "Adam pushing his Miata at The Ridge Raceway 2026.",
-            index: 4,
+            index: 5,
           },
           {
             src: lsfest,
             caption: "LS Fest 2026.",
-            index: 5,
+            index: 6,
           },
           {
             src: lsgrid,
             caption: "The Grid at LS Fest 2026.",
-            index: 6,
+            index: 7,
           },
         ],
         index: 0,
